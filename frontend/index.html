@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JiraFlow - Login</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="page-container">
+        <div class="auth-container">
+            <div class="brand">
+                <div class="logo">
+                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M11 21C15.9706 21 20 16.9706 20 12C20 7.02944 15.9706 3 11 3C6.02944 3 2 7.02944 2 12C2 16.9706 6.02944 21 11 21Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M22 22L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <h1>JiraFlow</h1>
+            </div>
+            
+            <div class="auth-box">
+                <!-- Login Form -->
+                <form id="login-form" class="auth-form active">
+                    <h2>Welcome back</h2>
+                    <p class="subtitle">Log in to your account to continue</p>
+                    
+                    <div id="login-error" class="error-message"></div>
+
+                    <div class="input-group">
+                        <label for="login-email">Email or Username</label>
+                        <input type="text" id="login-email" required placeholder="Enter your email or username">
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="login-password">Password</label>
+                        <input type="password" id="login-password" required placeholder="Enter your password">
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary" id="login-btn">Log In</button>
+                    
+                    <div class="form-footer">
+                        <p>Don't have an account? <a href="#" id="show-register">Sign up</a></p>
+                    </div>
+                </form>
+
+                <!-- Registration Form -->
+                <form id="register-form" class="auth-form">
+                    <h2>Create an account</h2>
+                    <p class="subtitle">Sign up to start managing your projects</p>
+                    
+                    <div id="register-error" class="error-message"></div>
+                    <div id="register-success" class="success-message"></div>
+
+                    <div class="input-group">
+                        <label for="reg-username">Username</label>
+                        <input type="text" id="reg-username" required placeholder="Choose a username">
+                    </div>
+
+                    <div class="input-group">
+                        <label for="reg-email">Email</label>
+                        <input type="email" id="reg-email" required placeholder="Enter your email">
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="reg-password">Password</label>
+                        <input type="password" id="reg-password" required placeholder="Create a password">
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary" id="register-btn">Sign Up</button>
+                    
+                    <div class="form-footer">
+                        <p>Already have an account? <a href="#" id="show-login">Log in</a></p>
+                    </div>
+                </form>
+            </div>
+        </div>
+        <div class="hero-section">
+            <div class="hero-content">
+                <h2>Manage your work seamlessly</h2>
+                <p>Track tasks, collaborate with your team, and ship faster with JiraFlow.</p>
+                <div class="feature-pills">
+                    <span class="pill">Agile Boards</span>
+                    <span class="pill">Real-time Sync</span>
+                    <span class="pill">Custom Workflows</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
